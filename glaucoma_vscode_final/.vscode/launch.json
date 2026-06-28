@@ -1,0 +1,59 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "▶ Generate Figures (no GPU needed)",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/evaluate.py",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "▶ Train Both Splits",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "args": ["--workers", "0"],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "▶ Train Random Split Only",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "args": ["--split", "random", "--workers", "0"],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "▶ Train Hospital Split Only",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "args": ["--split", "hospital", "--workers", "0"],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "▶ Evaluate from Checkpoint",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "args": ["--eval_only", "--workers", "0"],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "▶ Test Model (no dataset)",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/src/model.py",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "▶ Test Dataset",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/src/dataset.py",
+            "console": "integratedTerminal"
+        }
+    ]
+}
